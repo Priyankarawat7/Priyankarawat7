@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi 👋 I'm Priyanka Rawat
 
-<!--
-**Priyankarawat7/Priyankarawat7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer focused on building modern and scalable web applications.
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-Stack JavaScript Developer
+Building applications using React, Node.js, and MongoDB
+Interested in scalable backend systems and clean UI
+Currently improving my skills in advanced React and backend architecture
+🛠 Tech Stack
+
+Frontend
+
+HTML
+CSS
+JavaScript
+React
+Backend
+
+Node.js
+Express.js
+Database
+
+MongoDB
+SQL
+📌 Projects
+Here are some of my main projects:
+
+Full-Stack MERN App – Authentication, API, and database integration
+React Dashboard – Dynamic UI with reusable components
+REST API Server – Node.js API with authentication and database
+📈 GitHub Stats
+github:
+
+📫 Connect With Me
+GitHub: https://github.com/priyankarawat7
+LinkedIn:https://www.linkedin.com/in/priyanka-rawat-3b5a0a370/
+⚡ Always learning and building better web applications.
