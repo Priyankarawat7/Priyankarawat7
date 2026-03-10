@@ -34,6 +34,6 @@ REST API Server – Node.js API with authentication and database
 github:
 
 📫 Connect With Me
-GitHub: https://github.com/priyankarawat7
+GitHub: https://github.com/Priyankarawat7
 LinkedIn:https://www.linkedin.com/in/priyanka-rawat-3b5a0a370/
 ⚡ Always learning and building better web applications.
